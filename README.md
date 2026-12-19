@@ -4,11 +4,11 @@
 
 Paste a message and see a calibrated risk score, the words that drove it, link warnings, and whether common obfuscation attacks can fool the model.
 
-![Check tab](docs/img/check.png)
+![Check tab](docs/img/check.jpg)
 
 | Stress test | Evidence |
 |---|---|
-| ![Stress test](docs/img/stress.png) | ![Evidence](docs/img/evidence.png) |
+| ![Stress test](docs/img/stress.jpg) | ![Evidence](docs/img/evidence.jpg) |
 
 ## Why this project
 Most spam classifiers report one high accuracy number. ScamLens asks harder questions:
