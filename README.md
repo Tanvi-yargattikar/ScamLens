@@ -1,6 +1,7 @@
 # ScamLens
 
 **Explainable scam-SMS detection, stress-tested against disguise tricks.**
+
 Paste a message and see a calibrated risk score, the words that drove it, link warnings, and whether common obfuscation attacks can fool the model.
 
 ![Check tab](docs/img/check.png)
