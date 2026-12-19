@@ -1,0 +1,48 @@
+{
+  "created_at": "2026-12-18T07:36:42.240721+00:00",
+  "source_file": "spam_ham_india.csv",
+  "source_rows": 2267,
+  "split_sizes": {
+    "train": 1359,
+    "calibration": 227,
+    "test": 681
+  },
+  "seed": 42,
+  "model": "Character TF-IDF (2-5) + Logistic Regression + Platt calibration",
+  "split_note": "Stratified random split. Template-group leakage evaluation is a separate research experiment.",
+  "metrics": {
+    "precision": 1.0,
+    "recall": 0.9910714285714286,
+    "f1": 0.9955156950672646,
+    "pr_auc": 1.0,
+    "brier": 0.0034605442006628907
+  },
+  "classification_report": {
+    "legitimate": {
+      "precision": 0.9956427015250545,
+      "recall": 1.0,
+      "f1-score": 0.9978165938864629,
+      "support": 457.0
+    },
+    "spam_or_scam": {
+      "precision": 1.0,
+      "recall": 0.9910714285714286,
+      "f1-score": 0.9955156950672646,
+      "support": 224.0
+    },
+    "accuracy": 0.9970631424375918,
+    "macro avg": {
+      "precision": 0.9978213507625273,
+      "recall": 0.9955357142857143,
+      "f1-score": 0.9966661444768637,
+      "support": 681.0
+    },
+    "weighted avg": {
+      "precision": 0.9970759392025695,
+      "recall": 0.9970631424375918,
+      "f1-score": 0.997059763731543,
+      "support": 681.0
+    }
+  },
+  "notice": "Indian telecom SMS ham/spam labels may include promotions rather than fraud. The audit found no Devanagari text; Hinglish coverage is not verified. This is a random split and repeated templates may inflate scores."
+}

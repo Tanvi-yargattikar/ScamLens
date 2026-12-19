@@ -1,0 +1,76 @@
+{
+  "seed": 42,
+  "source_file": "spam_ham_india.csv",
+  "source_rows": 2267,
+  "random_split": {
+    "n_test": 681,
+    "metrics": {
+      "precision": 1.0,
+      "recall": 0.9910714285714286,
+      "f1": 0.9955156950672646,
+      "pr_auc": 1.0,
+      "recall_at_precision_0_90": 1.0
+    },
+    "bootstrap_95": {
+      "precision": {
+        "low_95": 1.0,
+        "high_95": 1.0
+      },
+      "recall": {
+        "low_95": 0.9757374683187834,
+        "high_95": 1.0
+      },
+      "f1": {
+        "low_95": 0.987719651563336,
+        "high_95": 1.0
+      },
+      "pr_auc": {
+        "low_95": 0.9999999999999998,
+        "high_95": 1.0000000000000002
+      }
+    },
+    "bootstrap_unit": "messages",
+    "split_sizes": {
+      "train": 1359,
+      "calibration": 227,
+      "test": 681
+    }
+  },
+  "template_group_split": {
+    "n_test": 636,
+    "metrics": {
+      "precision": 1.0,
+      "recall": 0.9747899159663865,
+      "f1": 0.9872340425531915,
+      "pr_auc": 0.999777688274098,
+      "recall_at_precision_0_90": 1.0
+    },
+    "bootstrap_95": {
+      "precision": {
+        "low_95": 1.0,
+        "high_95": 1.0
+      },
+      "recall": {
+        "low_95": 0.9557990277988759,
+        "high_95": 0.9925949297629499
+      },
+      "f1": {
+        "low_95": 0.9774000385776205,
+        "high_95": 0.9962837044100779
+      },
+      "pr_auc": {
+        "low_95": 0.9993003291324906,
+        "high_95": 1.0
+      }
+    },
+    "bootstrap_unit": "template_groups",
+    "split_sizes": {
+      "train": 1389,
+      "calibration": 242,
+      "test": 636
+    },
+    "unique_template_groups": 1999
+  },
+  "split_inflation_f1": 0.00828165251407309,
+  "note": "A positive difference indicates random split F1 was higher on this run; it does not prove universal inflation."
+}

@@ -1,0 +1,668 @@
+{
+  "seed": 42,
+  "source_file": "spam_ham_india.csv",
+  "source_rows": 2267,
+  "test_size": 681,
+  "tested_scam_messages": 224,
+  "clean_control_metrics": {
+    "A_baseline": {
+      "precision": 1.0,
+      "recall": 0.9910714285714286,
+      "f1": 0.9955156950672646
+    },
+    "B_normalized": {
+      "precision": 1.0,
+      "recall": 0.9910714285714286,
+      "f1": 0.9955156950672646
+    },
+    "C_augmented": {
+      "precision": 1.0,
+      "recall": 0.9910714285714286,
+      "f1": 0.9955156950672646
+    },
+    "D_augmented_normalized": {
+      "precision": 1.0,
+      "recall": 0.9910714285714286,
+      "f1": 0.9955156950672646
+    }
+  },
+  "clean_label_flip_rate_vs_baseline": {
+    "A_baseline": 0.0,
+    "B_normalized": 0.0,
+    "C_augmented": 0.002936857562408223,
+    "D_augmented_normalized": 0.002936857562408223
+  },
+  "mean_attacked_recall": {
+    "A_baseline": 0.9832589285714285,
+    "B_normalized": 0.9905133928571429,
+    "C_augmented": 0.992373511904762,
+    "D_augmented_normalized": 0.9914434523809522
+  },
+  "runs": [
+    {
+      "technique": "leetspeak",
+      "intensity": 0.1,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "leetspeak",
+      "intensity": 0.3,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9821428571428571,
+          "f1": 0.990990990990991
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "leetspeak",
+      "intensity": 0.5,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9955357142857143,
+          "f1": 0.9977628635346756
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "zero_width",
+      "intensity": 0.1,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "zero_width",
+      "intensity": 0.3,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9732142857142857,
+          "f1": 0.9864253393665159
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "zero_width",
+      "intensity": 0.5,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9553571428571429,
+          "f1": 0.9771689497716894
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "homoglyphs",
+      "intensity": 0.1,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "homoglyphs",
+      "intensity": 0.3,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9776785714285714,
+          "f1": 0.9887133182844243
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9821428571428571,
+          "f1": 0.990990990990991
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        }
+      }
+    },
+    {
+      "technique": "homoglyphs",
+      "intensity": 0.5,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9642857142857143,
+          "f1": 0.9818181818181818
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9821428571428571,
+          "f1": 0.990990990990991
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "spacing",
+      "intensity": 0.1,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9955357142857143,
+          "f1": 0.9977628635346756
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9955357142857143,
+          "f1": 0.9977628635346756
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9955357142857143,
+          "f1": 0.9977628635346756
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9955357142857143,
+          "f1": 0.9977628635346756
+        }
+      }
+    },
+    {
+      "technique": "spacing",
+      "intensity": 0.3,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    {
+      "technique": "spacing",
+      "intensity": 0.5,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9508928571428571,
+          "f1": 0.9748283752860412
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    {
+      "technique": "mixed_script",
+      "intensity": 0.1,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "mixed_script",
+      "intensity": 0.3,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9776785714285714,
+          "f1": 0.9887133182844243
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9821428571428571,
+          "f1": 0.990990990990991
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        }
+      }
+    },
+    {
+      "technique": "mixed_script",
+      "intensity": 0.5,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9642857142857143,
+          "f1": 0.9818181818181818
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9821428571428571,
+          "f1": 0.990990990990991
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "hxxp",
+      "intensity": 0.1,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "hxxp",
+      "intensity": 0.3,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "hxxp",
+      "intensity": 0.5,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "emoji_stuffing",
+      "intensity": 0.1,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9955357142857143,
+          "f1": 0.9977628635346756
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9955357142857143,
+          "f1": 0.9977628635346756
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "emoji_stuffing",
+      "intensity": 0.3,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "emoji_stuffing",
+      "intensity": 0.5,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9866071428571429,
+          "f1": 0.9932584269662922
+        }
+      }
+    },
+    {
+      "technique": "alternating_case",
+      "intensity": 0.1,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "alternating_case",
+      "intensity": 0.3,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    },
+    {
+      "technique": "alternating_case",
+      "intensity": 0.5,
+      "configurations": {
+        "A_baseline": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "B_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "C_augmented": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        },
+        "D_augmented_normalized": {
+          "precision": 1.0,
+          "recall": 0.9910714285714286,
+          "f1": 0.9955156950672646
+        }
+      }
+    }
+  ],
+  "note": "Augmentation adds one deterministic transformed training variant for each scam training message when the transform changes the text. Metrics describe this dataset/split only."
+}

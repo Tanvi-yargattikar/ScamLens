@@ -1,0 +1,73 @@
+{
+  "seed": 42,
+  "source_file": "spam_ham_india.csv",
+  "test_size": 681,
+  "brier_score": 0.0034605442006628907,
+  "expected_calibration_error": 0.019381080666670103,
+  "reliability_bins": [
+    {
+      "lower": 0.0,
+      "upper": 0.1,
+      "count": 447,
+      "mean_confidence": 0.011635837959125164,
+      "fraction_positive": 0.0
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.2,
+      "count": 9,
+      "mean_confidence": 0.1287271335173242,
+      "fraction_positive": 0.0
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.30000000000000004,
+      "count": 2,
+      "mean_confidence": 0.24774383013424967,
+      "fraction_positive": 0.5
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "count": 1,
+      "mean_confidence": 0.4887084724894257,
+      "fraction_positive": 1.0
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6000000000000001,
+      "count": 3,
+      "mean_confidence": 0.5530976364470345,
+      "fraction_positive": 1.0
+    },
+    {
+      "lower": 0.6000000000000001,
+      "upper": 0.7000000000000001,
+      "count": 2,
+      "mean_confidence": 0.659182214695566,
+      "fraction_positive": 1.0
+    },
+    {
+      "lower": 0.7000000000000001,
+      "upper": 0.8,
+      "count": 2,
+      "mean_confidence": 0.7481745063746337,
+      "fraction_positive": 1.0
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "count": 11,
+      "mean_confidence": 0.8774790170163453,
+      "fraction_positive": 1.0
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "count": 204,
+      "mean_confidence": 0.9904449811958985,
+      "fraction_positive": 1.0
+    }
+  ],
+  "note": "Bins and calibration errors are measured on the held-out random split; template duplicates may cross splits."
+}

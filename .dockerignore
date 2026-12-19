@@ -1,0 +1,16 @@
+.git
+.venv
+venv
+__pycache__
+*.py[cod]
+node_modules
+frontend/node_modules
+frontend/dist
+data/raw
+data/processed
+artifacts/results
+artifacts/*.db
+artifacts/scamlens.db
+.env
+.pytest_cache
+.ruff_cache

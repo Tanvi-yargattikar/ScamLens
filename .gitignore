@@ -1,0 +1,33 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Frontend dependencies and generated build
+frontend/node_modules/
+frontend/dist/
+
+# Local datasets (downloaded by scripts/download_kaggle.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Runtime database and user feedback
+artifacts/*.db
+artifacts/*.jsonl
+
+# Keep the shipped model and evaluation reports versioned
+!artifacts/models/
+!artifacts/models/metrics.json
+!artifacts/models/scamlens_char_model.joblib
+!artifacts/results/
+!artifacts/results/*.json

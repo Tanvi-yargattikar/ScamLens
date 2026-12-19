@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "source_file": "spam_ham_india.csv",
+  "hardware": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "inference_runs": 300,
+  "model_size_bytes": 505462,
+  "model_size_mb": 0.48204612731933594,
+  "median_latency_ms": 1.9497499999999999,
+  "p50_latency_ms": 1.9497499999999999,
+  "p95_latency_ms": 3.314365,
+  "note": "CPU, single-message inference. Latency depends on this machine and software environment."
+}
