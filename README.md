@@ -1,107 +1,106 @@
-# ScamLens 🔍
+# ScamLens
+### Explainable AI-Powered Scam SMS Detection and Robustness Analysis
 
-### Explainable AI-Powered Scam SMS Detection & Robustness Analysis
+ScamLens is an AI-powered SMS scam detection platform designed to identify suspicious messages, explain the reasoning behind predictions, detect potentially malicious URLs, and evaluate model robustness against text obfuscation techniques.
 
-ScamLens is an AI-powered SMS scam detection platform that analyzes suspicious messages, explains why they are flagged, identifies potentially malicious links, and tests whether text obfuscation techniques can bypass the detection model.
-
-Unlike traditional spam classifiers that only provide a prediction, ScamLens focuses on **explainability, calibrated risk estimation, and robustness testing**.
-
----
-
-## 📸 Application Preview
-
-### 1. Message Analysis
-
-Analyze SMS messages and receive a risk score, classification, detection signals, word-level explanations, and suspicious link warnings.
-
-
-
-### 2. Robustness & Stress Testing
-
-Test the model against different message obfuscation techniques and compare baseline predictions with normalized predictions.
-
-
-
-### 3. Evidence & Explainability
-
-Explore the evidence behind model predictions and understand the signals contributing to the classification.
-
-
+Unlike conventional spam classifiers that provide only a binary prediction, ScamLens combines explainable machine learning, calibrated risk estimation, suspicious link analysis, and adversarial robustness testing to provide a more transparent approach to SMS threat detection.
 
 ---
 
-## ✨ Key Features
+## Application Preview
+
+### Message Analysis
+
+Analyze SMS messages and receive a risk score, classification, detection signals, word-level explanations, and suspicious URL warnings.
+
+![ScamLens Message Analysis](docs/img/check.jpg)
+
+### Robustness and Stress Testing
+
+Evaluate the model against different text obfuscation techniques and compare baseline predictions with normalized predictions.
+
+![ScamLens Stress Testing](docs/img/stress.jpg)
+
+### Evidence and Explainability
+
+Understand the evidence behind model predictions through word-level analysis and supporting detection signals.
+
+![ScamLens Evidence Analysis](docs/img/evidence.jpg)
+
+---
+
+## Key Features
 
 - **AI-Powered SMS Classification:** Detects spam and suspicious SMS messages using Character-level TF-IDF and Logistic Regression.
-- **Explainable Predictions:** Identifies influential words using an occlusion-based explanation method.
-- **Calibrated Risk Scores:** Uses Platt probability calibration to produce more reliable model probability estimates.
-- **Suspicious Link Detection:** Checks for look-alike brands, URL shorteners, IP-based hosts, and non-HTTPS links.
-- **Adversarial Stress Testing:** Evaluates model robustness against eight text obfuscation attacks.
-- **Text Normalization Defense:** Tests whether normalization techniques improve detection under obfuscation.
-- **Model Evaluation:** Compares random and template-grouped data splits.
+- **Explainable Predictions:** Identifies influential words using an occlusion-based explanation technique.
+- **Calibrated Risk Estimation:** Uses Platt scaling to calibrate model probability estimates.
+- **Suspicious URL Detection:** Identifies look-alike brands, URL shorteners, IP-based hosts, and non-HTTPS links using heuristic checks.
+- **Adversarial Robustness Testing:** Evaluates model performance against eight text obfuscation attacks.
+- **Text Normalization Defense:** Compares detection performance before and after text normalization.
+- **Leakage-Aware Evaluation:** Compares random and template-grouped dataset splits.
 - **Privacy-Aware Feedback:** Allows users to report incorrect predictions without storing message text.
 
 ---
 
-## 🧠 How It Works
+## System Workflow
 
-ScamLens follows a machine learning pipeline:
+ScamLens follows a machine learning pipeline to analyze and evaluate suspicious SMS messages.
 
-1. **Input:** User submits an SMS message.
-2. **Preprocessing:** The message is processed and converted into character-level TF-IDF features.
+1. **Message Input:** The user submits an SMS message through the web interface.
+2. **Text Preprocessing:** Input text is processed and converted into character-level TF-IDF features.
 3. **Classification:** A Logistic Regression model predicts whether the message is spam or ham.
-4. **Calibration:** Platt scaling calibrates the model's probability estimates.
-5. **Explainability:** Word-level occlusion analysis identifies influential text.
-6. **URL Analysis:** Suspicious links are checked using heuristic rules.
-7. **Robustness Testing:** The message can be evaluated against obfuscation attacks and normalization defenses.
-8. **Output:** The interface displays the classification, estimated risk, and supporting evidence.
+4. **Probability Calibration:** Platt scaling calibrates the model's probability estimates.
+5. **Explainability:** Word-level occlusion analysis identifies influential parts of the message.
+6. **URL Analysis:** Suspicious links are evaluated using heuristic detection rules.
+7. **Robustness Evaluation:** The message can be tested against obfuscation attacks and normalization defenses.
+8. **Result Visualization:** The application presents the prediction, estimated risk, and supporting evidence.
 
 ---
 
-## 📊 Model Performance & Evaluation
+## Model Performance and Evaluation
 
-**Dataset:** Indian Telecom SMS Spam Collection
-**Dataset size:** 2,267 SMS messages
-**Random seed:** 42
+**Dataset:** Indian Telecom SMS Spam Collection  
+**Dataset Size:** 2,267 SMS messages  
+**Random Seed:** 42
 
-| Experiment                        |   Result |
-| --------------------------------- | -------: |
-| Random split – F1 Score           |    0.996 |
-| Random split – Recall             |    0.991 |
-| Template-grouped split – F1 Score |    0.987 |
-| Template-grouped split – Recall   |    0.975 |
-| Recall under attack – Baseline    |    0.983 |
-| Recall under attack – Normalized  |    0.991 |
-| Median CPU inference time         | \~1.2 ms |
-| Model size                        |  0.48 MB |
+| Evaluation Metric | Result |
+|---|---:|
+| Random Split – F1 Score | 0.996 |
+| Random Split – Recall | 0.991 |
+| Template-Grouped Split – F1 Score | 0.987 |
+| Template-Grouped Split – Recall | 0.975 |
+| Recall Under Attack – Baseline | 0.983 |
+| Recall Under Attack – Normalized | 0.991 |
+| Median CPU Inference Time | ~1.2 ms |
+| Model Size | 0.48 MB |
 
-### Evaluation Approach
+### Evaluation Methodology
 
-ScamLens evaluates performance using both random and template-grouped splits to investigate the effect of similar message templates appearing across training and evaluation data.
+The project evaluates the model using random and template-grouped data splits to investigate the influence of similar message templates across training and evaluation datasets.
 
-It also evaluates robustness against text obfuscation and compares model behavior before and after normalization.
+Robustness experiments examine how text obfuscation affects classification and whether normalization improves detection performance.
 
-**Important:** These metrics are measured on the distribution of the selected dataset. They do not establish real-world scam detection accuracy or guarantee protection against financial fraud. Predictions are model estimates, not definitive judgments.
-
----
-
-## 🛠️ Technology Stack
-
-| Category                 | Technologies                      |
-| ------------------------ | --------------------------------- |
-| Frontend                 | React 19, JavaScript, Vite        |
-| UI & Animation           | CSS, Motion                       |
-| Backend                  | Python, FastAPI, Pydantic         |
-| Database                 | SQLAlchemy                        |
-| Machine Learning         | Scikit-learn, Logistic Regression |
-| NLP & Feature Extraction | Character-level TF-IDF            |
-| Data Processing          | Pandas, NumPy                     |
-| Testing                  | Pytest                            |
-| Deployment & Development | Docker, GitHub Actions            |
+**Evaluation Disclaimer:** These results are measured on the selected dataset distribution and do not establish real-world scam detection accuracy. High evaluation scores do not guarantee protection against financial fraud. All risk scores should be interpreted as model estimates rather than definitive judgments.
 
 ---
 
-## 📂 Project Structure
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React 19, JavaScript, Vite |
+| UI and Animation | CSS, Motion |
+| Backend | Python, FastAPI, Pydantic |
+| Database | SQLAlchemy |
+| Machine Learning | Scikit-learn, Logistic Regression |
+| Feature Extraction | Character-level TF-IDF |
+| Data Processing | Pandas, NumPy |
+| Testing | Pytest |
+| Development and Deployment | Docker, GitHub Actions |
+
+---
+
+## Project Structure
 
 ```text
 ScamLens/
@@ -132,8 +131,12 @@ ScamLens/
 ├── configs/
 ├── data/
 │   └── raw/
+│
 ├── docs/
 │   ├── img/
+│   │   ├── check.jpg
+│   │   ├── stress.jpg
+│   │   └── evidence.jpg
 │   ├── API.md
 │   ├── DATASETS.md
 │   ├── EVALUATION.md
@@ -153,11 +156,11 @@ ScamLens/
 
 ---
 
-## 🚀 Installation & Setup
+## Installation and Setup
 
 ### Prerequisites
 
-- Python 3.11 or 3.12
+- Python 3.11 or Python 3.12
 - Node.js 22 or later
 - Git
 - Internet connection for the initial dataset download
@@ -192,37 +195,35 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 3. Download Dataset & Run the Application
+### 3. Download the Dataset and Run the Application
 
 ```bash
 python run.py
 ```
 
-On the first run, ScamLens downloads the public dataset from Kaggle and trains the model.
+During the first run, the application downloads the public dataset from Kaggle and trains the machine learning model.
 
-If Kaggle authentication or dataset consent is required, configure Kaggle access or manually place the dataset at:
+If Kaggle authentication or dataset consent is required, configure Kaggle credentials or manually place the downloaded CSV file at:
 
 ```text
 data/raw/spam_ham_india.csv
 ```
 
-### 4. Open the Application
+### 4. Access the Application
 
-Once the application starts, open:
+After the application starts, open:
 
 ```text
 http://localhost:8000
 ```
 
-### 5. Run with Docker
-
-If Docker is installed:
+### 5. Run Using Docker
 
 ```bash
 docker compose up --build
 ```
 
-### 6. Frontend Development Mode
+### 6. Run Frontend in Development Mode
 
 ```bash
 cd frontend
@@ -232,7 +233,7 @@ npm ci
 npm run dev
 ```
 
-### 7. Run Tests
+### 7. Execute Automated Tests
 
 From the project root:
 
@@ -244,82 +245,87 @@ python -m pytest -q
 
 ---
 
-## 🔌 API Endpoints
+## API Documentation
 
-| Method | Endpoint              | Description                                      |
-| ------ | --------------------- | ------------------------------------------------ |
-| POST   | `/api/analyze`        | Analyze SMS and return risk prediction           |
-| POST   | `/api/explain`        | Generate word-level explanations and link checks |
-| POST   | `/api/lab`            | Run obfuscation and normalization tests          |
-| POST   | `/api/feedback`       | Submit incorrect prediction feedback             |
-| GET    | `/api/results/{name}` | Retrieve experiment reports                      |
+ScamLens exposes REST API endpoints for message analysis, explainability, robustness testing, and feedback.
 
-For detailed API information, refer to [`docs/API.md`](docs/API.md).
+| HTTP Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/analyze` | Analyzes an SMS and returns a risk prediction |
+| POST | `/api/explain` | Generates word-level explanations and URL checks |
+| POST | `/api/lab` | Executes obfuscation and normalization experiments |
+| POST | `/api/feedback` | Accepts feedback on incorrect predictions |
+| GET | `/api/results/{name}` | Retrieves experiment reports |
 
----
-
-## 🔬 Research & Evaluation
-
-ScamLens explores several aspects of reliable text classification:
-
-- Character-level feature extraction for detecting manipulated text.
-- Probability calibration for more meaningful risk estimates.
-- Word-level occlusion for prediction explainability.
-- Template-aware evaluation to investigate data leakage.
-- Adversarial text transformations and normalization defenses.
-- Bootstrap confidence intervals for evaluation comparisons.
-
-Additional experiment details are available in the `docs/` and `artifacts/results/` directories.
+For additional API specifications, refer to [API Documentation](docs/API.md).
 
 ---
 
-## ⚠️ Limitations
+## Research and Technical Contributions
+
+ScamLens explores several important aspects of machine learning-based suspicious message detection:
+
+- Character-level feature extraction for identifying manipulated text.
+- Probability calibration for more meaningful risk estimation.
+- Occlusion-based explainability for understanding model predictions.
+- Template-aware evaluation to investigate potential data leakage.
+- Adversarial text transformations to evaluate model robustness.
+- Text normalization as a defense against common obfuscation techniques.
+- Bootstrap confidence intervals for experimental comparisons.
+
+Detailed methodology and evaluation information are available in the `docs/` directory.
+
+---
+
+## Limitations
 
 - The model is trained on one public SMS dataset and may not generalize to all real-world scam messages.
-- High evaluation scores do not guarantee real-world detection performance.
-- A hand-written rule lowers scores for routine debit/credit alerts without links or requests.
-- The brand list used for suspicious link detection is limited.
+- Evaluation metrics do not guarantee real-world detection performance.
+- A hand-written rule lowers scores for routine debit and credit alerts without links or requests.
+- The brand list used for suspicious URL detection is limited.
 - User feedback is saved locally in `artifacts/feedback.jsonl` but is not currently used for model retraining.
-- ScamLens is an assistive detection tool and should not replace independent verification of suspicious messages.
+- ScamLens is an assistive detection system and should not replace independent verification of suspicious messages.
 
 ---
 
-## 📚 Dataset
+## Dataset
 
 **Indian Telecom SMS Spam Collection**
 
-Source: [Kaggle – Junioralive](https://www.kaggle.com/datasets/junioralive/india-spam-sms-classification)
+Source: [Kaggle – Indian Telecom SMS Spam Classification](https://www.kaggle.com/datasets/junioralive/india-spam-sms-classification)
 
-The dataset is downloaded during initial setup and is not included in this repository.
+The dataset is downloaded during the initial setup and is not included in this repository.
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
-- Expand training data with more diverse and recent scam-message patterns.
-- Improve multilingual SMS detection.
+- Expand the training dataset with more diverse and recent scam-message patterns.
+- Improve multilingual SMS classification.
 - Expand suspicious URL and brand detection coverage.
-- Evaluate robustness on external datasets.
+- Evaluate model robustness using independent external datasets.
 - Explore additional explainability techniques.
 - Improve model monitoring and feedback-based evaluation.
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Tanvi Yargattikar**
 
-Artificial Intelligence & Data Science Engineering Student
+Artificial Intelligence and Data Science Engineering Student
 
-- GitHub: [@Tanvi-yargattikar](https://github.com/Tanvi-yargattikar)
-- Project Repository: [ScamLens](https://github.com/Tanvi-yargattikar/ScamLens)
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+- GitHub: [Tanvi-yargattikar](https://github.com/Tanvi-yargattikar)
+- Project: [ScamLens Repository](https://github.com/Tanvi-yargattikar/ScamLens)
 
 ---
 
-\<p align="center">   \<b>ScamLens — Making suspicious messages easier to understand, evaluate, and investigate.\</b> \</p>
+## License
+
+This project is licensed under the MIT License. Refer to the [LICENSE](LICENSE) file for additional information.
+
+---
+
+<p align="center">
+  <b>ScamLens — Making suspicious messages easier to understand, evaluate, and investigate.</b>
+</p>
